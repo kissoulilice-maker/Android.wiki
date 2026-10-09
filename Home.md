@@ -1,141 +1,142 @@
 
-# Android Studio Wiki
+# Wiki Android Studio
 
-## Welcome
+## Bienvenue
 
-Welcome to the Android Studio Wiki.
+Bienvenue sur le Wiki Android Studio.
 
-This wiki provides an overview of Android Studio, its development tools, its supported technologies, and the basic steps required to develop Android applications.
+Ce wiki présente Android Studio, ses outils de développement, les technologies compatibles et les étapes essentielles pour créer des applications Android.
 
-## 1. What is Android Studio?
+## 1. Qu'est-ce qu'Android Studio ?
 
-Android Studio is the official Integrated Development Environment (IDE) for Android application development.
+Android Studio est l'environnement de développement intégré (IDE) officiel pour le développement d'applications Android.
 
-It provides tools to write code, design user interfaces, test applications, identify errors, and build applications for Android devices.
+Il permet d'écrire du code, de concevoir des interfaces, de tester des applications, de rechercher des erreurs et de générer des applications pour les appareils Android.
 
-## 2. Main Features
+## 2. Fonctionnalités principales
 
-### Code Editor
-- Code completion.
-- Syntax highlighting.
-- Error detection.
-- Code navigation and refactoring.
+### Éditeur de code
+- Suggestions automatiques de code.
+- Coloration syntaxique.
+- Détection des erreurs.
+- Navigation et refactorisation du code.
 
-### User Interface Development
-- Jetpack Compose support.
-- Layout previews.
-- Material Design components.
-- Visual interface inspection.
+### Création d'interfaces
+- Prise en charge de Jetpack Compose.
+- Aperçu des interfaces.
+- Composants Material Design.
+- Inspection des mises en page.
 
-### Testing and Debugging
-- Android Emulator.
-- Debugger and breakpoints.
-- Logcat for application logs.
-- Performance analysis tools.
+### Tests et débogage
+- Émulateur Android.
+- Débogueur et points d'arrêt.
+- Logcat pour consulter les journaux.
+- Outils d'analyse des performances.
 
-### Build and Distribution
-- Gradle build system.
-- APK generation.
-- Android App Bundle generation.
-- Build variants and signing configuration.
+### Compilation et distribution
+- Système de compilation Gradle.
+- Génération de fichiers APK.
+- Génération de fichiers Android App Bundle.
+- Configuration des variantes et de la signature des applications.
 
-## 3. Supported Technologies
+## 3. Technologies compatibles
 
 - Kotlin
 - Java
-- XML layouts
+- Interfaces XML
 - Jetpack Compose
 - Android SDK
 - Gradle
 
 ## 4. Installation
 
-1. Visit the official Android Studio website.
-2. Download the installer for your operating system.
-3. Install Android Studio.
-4. Complete the setup wizard.
-5. Install the required Android SDK components.
-6. Create a new project or open an existing one.
+1. Accéder au site officiel d'Android Studio.
+2. Télécharger l'installateur adapté à son système d'exploitation.
+3. Installer Android Studio.
+4. Suivre l'assistant de configuration.
+5. Installer les composants nécessaires du SDK Android.
+6. Créer un projet ou ouvrir un projet existant.
 
-Official download page: https://developer.android.com/studio
+Site officiel : https://developer.android.com/studio
 
-## 5. Creating an Android Project
+## 5. Créer un projet Android
 
-1. Open Android Studio.
-2. Select **New Project**.
-3. Choose a project template.
-4. Enter the project name and package name.
-5. Select the programming language and minimum SDK.
-6. Finish creating the project.
-7. Wait for Gradle synchronization.
+1. Ouvrir Android Studio.
+2. Sélectionner **New Project** (Nouveau projet).
+3. Choisir un modèle de projet.
+4. Saisir le nom du projet et le nom du package.
+5. Choisir le langage et le SDK minimum.
+6. Terminer la création du projet.
+7. Attendre la synchronisation Gradle.
 
-## 6. Project Structure
+## 6. Structure d'un projet
 
-A typical Android project contains:
+Un projet Android classique contient les éléments suivants :
 
-- `app/`: application module.
-- `src/main/`: main application source files.
-- `AndroidManifest.xml`: application configuration.
-- `java/` or `kotlin/`: source code.
-- `res/`: resources such as images, strings, and layouts.
-- `build.gradle.kts`: Gradle build configuration.
-- `settings.gradle.kts`: project module configuration.
+- `app/` : module de l'application.
+- `src/main/` : fichiers sources principaux.
+- `AndroidManifest.xml` : configuration de l'application.
+- `java/` ou `kotlin/` : code source.
+- `res/` : ressources, images, textes et mises en page.
+- `build.gradle.kts` : configuration de compilation Gradle.
+- `settings.gradle.kts` : configuration des modules du projet.
 
-The exact structure depends on the project template and configuration.
+La structure exacte dépend du modèle et de la configuration du projet.
 
-## 7. Running an Application
+## 7. Lancer une application
 
-1. Open the project.
-2. Synchronize Gradle.
-3. Connect an Android device or start an emulator.
-4. Select the application run configuration.
-5. Click **Run**.
-6. Review errors in the Build window if compilation fails.
+1. Ouvrir le projet.
+2. Synchroniser Gradle.
+3. Connecter un téléphone Android ou démarrer un émulateur.
+4. Sélectionner la configuration d'exécution de l'application.
+5. Cliquer sur **Run** (Exécuter).
+6. En cas d'échec, consulter la fenêtre **Build** pour identifier l'erreur.
 
-## 8. Troubleshooting
+## 8. Résolution des problèmes
 
-### Gradle synchronization errors
-Check the internet connection, Gradle configuration, and Android Gradle Plugin compatibility.
+### Erreurs de synchronisation Gradle
+Vérifier la connexion Internet, la configuration Gradle et la compatibilité des versions.
 
-### Unresolved references
-Verify imports, package names, dependencies, and source file locations.
+### Références non résolues
+Vérifier les imports, les noms de packages, les dépendances et l'emplacement des fichiers.
 
-### Emulator problems
-Check the emulator status, available memory, and virtualization configuration.
+### Problèmes d'émulateur
+Vérifier son état, la mémoire disponible et la configuration de la virtualisation.
 
-### Build failures
-Read the first relevant error in the Build Output window before changing code.
+### Échec de compilation
+Lire la première erreur pertinente dans la fenêtre **Build Output** avant de modifier le code.
 
-## 9. Useful Resources
+## 9. Ressources utiles
 
-- Android Studio: https://developer.android.com/studio
-- Android Developers: https://developer.android.com/
-- Kotlin documentation: https://kotlinlang.org/docs/
-- Jetpack Compose: https://developer.android.com/develop/ui/compose
-- Android Studio release notes: https://developer.android.com/studio/releases
+- Android Studio : https://developer.android.com/studio
+- Documentation Android : https://developer.android.com/
+- Documentation Kotlin : https://kotlinlang.org/docs/
+- Jetpack Compose : https://developer.android.com/develop/ui/compose
+- Notes de version : https://developer.android.com/studio/releases
 
-## 10. Frequently Asked Questions
+## 10. Questions fréquentes
 
-### Which language should I use?
-Kotlin is the recommended starting point for modern Android development.
+### Quel langage utiliser ?
+Kotlin est un choix recommandé pour le développement moderne d'applications Android.
 
-### Can I test an application without a phone?
-Yes. Android Studio includes tools to create and run virtual Android devices.
+### Peut-on tester une application sans téléphone ?
+Oui. Android Studio permet de créer et d'utiliser des appareils Android virtuels grâce à son émulateur.
 
-### What is Jetpack Compose?
-Jetpack Compose is a modern toolkit for building native Android user interfaces using Kotlin.
+### Qu'est-ce que Jetpack Compose ?
+Jetpack Compose est une boîte à outils permettant de créer des interfaces Android natives avec Kotlin.
 
-### What is Gradle?
-Gradle automates tasks such as compiling code, resolving dependencies, and packaging applications.
+### Qu'est-ce que Gradle ?
+Gradle automatise des tâches telles que la compilation du code, la gestion des dépendances et la création des applications.
 
-## 11. Contributing
+## 11. Contribution au Wiki
 
-When updating this wiki:
-- Keep instructions clear and accurate.
-- Prefer official Android documentation.
-- Include reproducible steps.
-- Update links when documentation changes.
+Lors de la mise à jour de ce wiki :
 
-## License and Trademarks
+- Rédiger des instructions claires et précises.
+- Privilégier la documentation officielle.
+- Fournir des étapes reproductibles.
+- Mettre à jour les liens lorsque la documentation évolue.
 
-Android Studio is a Google product. Refer to the official website and applicable terms for licensing and trademark information.
+## Licence et marques
+
+Android Studio est un produit de Google. Consulter le site officiel et les conditions applicables pour les informations relatives aux licences et aux marques.
